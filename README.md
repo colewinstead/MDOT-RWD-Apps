@@ -1,5 +1,10 @@
 # MDOT Roadway Design Apps
 
+> **This repository is a historical reference.** The maintained SS-2A, SS-3 / SS-4, Junction Boxes, and Structure Excavation calculators are free in [VeriCivil](https://vericivil.com/calculators) and in both [Windows editions](https://vericivil.com/downloads). Open earlier JSON files in VeriCivil with **Open roadway project** and save a new portable copy.
+>
+> Future development is tracked in [VeriCivil issue #174](https://github.com/colewinstead/VeriCivil/issues/174). The [Bridge End Pavement draft](https://github.com/colewinstead/VeriCivil/tree/main/drafts/mdot/BridgeEndPave) has been preserved there for future integration. The old HTML files, source, executables, DLLs, and project history below remain available for reference.
+
+
 Open a modernized HTML file directly in a current browser on Mac or Windows. Each file contains the complete offline app; you can copy it anywhere without installing anything or keeping the rest of this repository.
 
 | App | Purpose | Instructions and calculation limits |
